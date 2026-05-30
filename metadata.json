@@ -1,0 +1,6 @@
+{
+  "name": "Womenz Beauty World",
+  "description": "Premium bridal makeup, styling, skin care treatments and luxury wellness services in Ludhiana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

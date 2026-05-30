@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --color-primary: #8B1E3F;
+  --color-primary-dark: #6A1730;
+  --color-secondary: #D4AF37;
+  --color-secondary-dark: #B5952F;
+  --color-accent: #F8E8EA;
+  --color-dark: #1E1E1E;
+  --color-light: #FFFFFF;
+  --color-background: #FAF8F7;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-background text-dark;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
